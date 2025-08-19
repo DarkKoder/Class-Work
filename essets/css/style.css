@@ -1,0 +1,28 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+.constainer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: rgb(58, 58, 62);
+    color: white;
+    padding: 15px 10px;
+}
+
+.constainer .logo  {
+    color: aqua;
+}
+
+.constainer .nav ul {
+    display: flex;
+    list-style-type: none;
+}
+
+.constainer .nav a {
+    margin-right: 15px;
+}
